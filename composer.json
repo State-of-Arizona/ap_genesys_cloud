@@ -1,0 +1,10 @@
+{
+  "name": "state-of-arizona/ap_genesys_cloud",
+  "type": "drupal-ap-module",
+  "description": "Chat bot using AZNET II and Lumen's recommended configuration for sites using Genesys Cloud web messaging.",
+  "homepage": "https://github.com/State-of-Arizona/ap_genesys_cloud",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "enshrined/svg-sanitize": "^1.0"
+  }
+}

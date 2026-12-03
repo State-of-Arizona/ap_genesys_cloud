@@ -1,0 +1,11 @@
+name: 'Genesys Cloud/API - Chat'
+type: module
+description: 'The chat bot feature of Genesys Cloud/API: chat deployments and the Chat Icon block. Installed automatically with the parent module.'
+core_version_requirement: ^9.3 || ^10 || ^11
+package: Agency Platform
+hidden: true
+
+dependencies:
+  - ap_genesys_cloud:ap_genesys_cloud
+  - drupal:block
+  - drupal:file
